@@ -512,3 +512,100 @@ body{
  .welcome,.contact-section{border-radius:22px}
 }
 @media(prefers-reduced-motion:reduce){.fall-leaf,.fall-petal{animation:none;display:none}html{scroll-behavior:auto}}
+
+
+/* RESET UNIVERSAL */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    max-width: 100%;
+    overflow-x: clip;
+    font-family: Arial, sans-serif;
+}
+
+/* GAMBAR RESPONSIF */
+img,
+video,
+iframe,
+svg {
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+    display: block;
+}
+
+/* CONTAINER UNIVERSAL */
+.container {
+    width: min(100% - 32px, 1200px);
+    margin-inline: auto;
+}
+
+/* SEMUA SECTION */
+section {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* GRID RESPONSIF */
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 20px;
+}
+
+/* TEKS RESPONSIF */
+h1 {
+    font-size: clamp(1.7rem, 4vw, 3rem);
+}
+
+h2 {
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+}
+
+p {
+    font-size: clamp(0.9rem, 1.5vw, 1.05rem);
+    line-height: 1.7;
+}
+
+/* TABLE RESPONSIF */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* HP */
+@media (max-width: 600px) {
+    .container {
+        width: calc(100% - 24px);
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* TABLET */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .container {
+        width: calc(100% - 40px);
+    }
+}
+
