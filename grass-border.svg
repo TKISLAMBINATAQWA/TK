@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="110" viewBox="0 0 1600 110" fill="none">
+ <defs>
+  <linearGradient id="hill" x1="800" y1="28" x2="800" y2="110" gradientUnits="userSpaceOnUse"><stop stop-color="#8BCF58"/><stop offset="1" stop-color="#238A43"/></linearGradient>
+  <linearGradient id="blade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#A6DF55"/><stop offset="1" stop-color="#277D3A"/></linearGradient>
+ </defs>
+ <path d="M0 65C145 37 225 78 360 59S610 30 770 60s270 11 400-9 280-7 430 18v41H0V65Z" fill="#B6E56C" opacity=".8"/>
+ <path d="M0 77c150-31 246 20 390-3 150-24 230-20 365 1 145 22 260-25 410-9 155 16 280-8 435-1v45H0V77Z" fill="url(#hill)"/>
+ <g stroke="url(#blade)" stroke-width="5" stroke-linecap="round">
+  <path d="M22 91 8 45m25 47 5-58m14 60 22-45M105 96 91 48m29 47 7-62m15 65 23-45M230 95l-9-48m28 50 14-59m11 58 24-44M360 98l-15-53m32 52 8-62m12 61 24-42M510 96l-8-51m28 52 16-59m10 59 24-42M660 96l-16-52m37 52 6-64m18 65 23-47M820 97l-10-51m28 52 17-60m10 59 25-43M980 97l-13-53m31 54 8-63m17 62 24-44M1140 96l-9-52m27 53 18-61m12 59 22-42M1300 96l-14-52m32 53 9-63m17 61 24-44M1460 97l-10-52m29 52 17-61m12 60 24-42M1550 97l-8-50m24 50 17-57"/>
+ </g>
+ <g fill="#FFF7D8" stroke="#F5C84D" stroke-width="2">
+  <g transform="translate(170 76)"><circle cy="-10" r="6"/><circle cx="9" cy="-3" r="6"/><circle cx="6" cy="8" r="6"/><circle cx="-6" cy="8" r="6"/><circle cx="-9" cy="-3" r="6"/><circle r="4" fill="#F3B93F"/></g>
+  <g transform="translate(440 88) scale(.8)"><circle cy="-10" r="6"/><circle cx="9" cy="-3" r="6"/><circle cx="6" cy="8" r="6"/><circle cx="-6" cy="8" r="6"/><circle cx="-9" cy="-3" r="6"/><circle r="4" fill="#F3B93F"/></g>
+  <g transform="translate(760 83) scale(.9)"><circle cy="-10" r="6"/><circle cx="9" cy="-3" r="6"/><circle cx="6" cy="8" r="6"/><circle cx="-6" cy="8" r="6"/><circle cx="-9" cy="-3" r="6"/><circle r="4" fill="#F3B93F"/></g>
+  <g transform="translate(1090 84) scale(.8)"><circle cy="-10" r="6"/><circle cx="9" cy="-3" r="6"/><circle cx="6" cy="8" r="6"/><circle cx="-6" cy="8" r="6"/><circle cx="-9" cy="-3" r="6"/><circle r="4" fill="#F3B93F"/></g>
+  <g transform="translate(1415 79)"><circle cy="-10" r="6"/><circle cx="9" cy="-3" r="6"/><circle cx="6" cy="8" r="6"/><circle cx="-6" cy="8" r="6"/><circle cx="-9" cy="-3" r="6"/><circle r="4" fill="#F3B93F"/></g>
+ </g>
+</svg>
